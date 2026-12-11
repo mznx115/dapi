@@ -63,7 +63,7 @@ jobs:
           make clean
           make release-windows
           # make release-linux
-          # make release-cli
+          make release-cli
           # 如果要 mac 包，mac 必须用 macos runner，ubuntu 不能交叉出 mac app
           # make app
 
